@@ -23,8 +23,17 @@ body {
     text-align: center;
     font-family: "Nunito", sans-serif;
     overflow-x: clip;
-    padding-bottom: 4rem;
+    padding-bottom: 0rem;
+    flex-direction: column;
+    display: flex;
+
 }
+
+main {
+    flex: 1;
+}
+
+
 
 /* Header & Navigation */
 header {
@@ -40,6 +49,7 @@ header {
     top: 0;
     z-index: 100;
     background-color: rgba(16, 17, 20, 0.85);
+    margin-bottom: 13rem;
 }
 
 
