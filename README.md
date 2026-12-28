@@ -1,6 +1,6 @@
 # Nice-School
 
-Nice-School est un client web gratuit, sans pub et Open-Source pour ÉcoleDirecte.
+Nice-School est un client web (non-officiel) gratuit, sans pub et Open-Source pour ÉcoleDirecte.
 
 ## Votre établissement bloque l'accès à votre moyenne-général ? 
 
