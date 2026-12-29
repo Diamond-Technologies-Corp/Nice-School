@@ -18,6 +18,6 @@ Nice-School s'en occupe.
 
 # Aides / Support... :
 
-Contactez-moi sur Discord pour tout : @milka330_47221
+Contactez-moi sur Discord : @milka330_47221
 
 Ou ouvrer un ticket Github.
